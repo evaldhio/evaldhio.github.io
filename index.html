@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Farming Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .card {
+      border-radius: 12px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+      border: none;
+      height: 120px;
+    }
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #555;
+      margin-bottom: 8px;
+    }
+    .card-value {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .left-border-primary { border-left: 6px solid #0d6efd; }
+    .left-border-success { border-left: 6px solid #198754; }
+    .left-border-info    { border-left: 6px solid #0dcaf0; }
+    .left-border-warning { border-left: 6px solid #ffc107; }
+    .left-border-danger  { border-left: 6px solid #dc3545; }
+
+    .col-5th {
+      flex: 0 0 20%;
+      max-width: 20%;
+    }
+    @media (max-width: 992px) {
+      .col-5th { flex: 0 0 33.33%; max-width: 33.33%; }
+    }
+    @media (max-width: 768px) {
+      .col-5th { flex: 0 0 50%; max-width: 50%; }
+    }
+    @media (max-width: 576px) {
+      .col-5th { flex: 0 0 100%; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-4">
+    <h3 class="mb-4 fw-bold">Smart Farming</h3>
+    <div class="row g-3">
+
+      <div class="col-5th">
+        <div class="card left-border-primary text-center">
+          <div class="card-body">
+            <h6 class="card-title">KELEMBABAN (RH)</h6>
+            <p class="card-value text-primary">54 %</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-success text-center">
+          <div class="card-body">
+            <h6 class="card-title">TDS</h6>
+            <p class="card-value text-success">400 ppm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-info text-center">
+          <div class="card-body">
+            <h6 class="card-title">KEKERUHAN (TURBID)</h6>
+            <p class="card-value text-info">18 NTU</p>
+            <div class="progress" style="height: 6px;">
+              <div class="progress-bar bg-info" style="width: 40%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-warning text-center">
+          <div class="card-body">
+            <h6 class="card-title">TEMPERATUR AIR (WTEMP)</h6>
+            <p class="card-value text-warning">25 °C</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-danger text-center">
+          <div class="card-body">
+            <h6 class="card-title">ALIRAN AIR (WFLOW)</h6>
+            <p class="card-value text-danger">34</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-primary text-center">
+          <div class="card-body">
+            <h6 class="card-title">OKSIGEN TERLARUT (DISS. OXYGEN)</h6>
+            <p class="card-value text-primary">10 ppm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-success text-center">
+          <div class="card-body">
+            <h6 class="card-title">INTENSITAS CAHAYA (LUX)</h6>
+            <p class="card-value text-success">100 Lux</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-info text-center">
+          <div class="card-body">
+            <h6 class="card-title">TEMPERATUR UDARA (AMTEMP)</h6>
+            <p class="card-value text-info">34 °C</p>
+            <div class="progress" style="height: 6px;">
+              <div class="progress-bar bg-info" style="width: 70%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-warning text-center">
+          <div class="card-body">
+            <h6 class="card-title">EC</h6>
+            <p class="card-value text-warning">2</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-5th">
+        <div class="card left-border-danger text-center">
+          <div class="card-body">
+            <h6 class="card-title">pH</h6>
+            <p class="card-value text-danger">7.1</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
